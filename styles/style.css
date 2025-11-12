@@ -1,0 +1,36 @@
+#pagina 
+{
+	background-color : #0f0f0fff;
+	color : white;
+	text-align : center ;
+	font-family: 'Times New Roman','Times','serif';
+}
+#poza 
+{
+	display : block;
+	height : 200px;
+	width : 200px;
+	border-radius:50%;
+	opacity:0.8;
+}
+#buton
+{
+	margin-top:20px;
+}
+ul
+{
+	text-align:left;
+}
+p
+{
+	color : lightgrey;
+}
+table
+{
+	color : lightgreen;
+}
+div {
+	width : 40%;
+	margin : auto;
+}
+
